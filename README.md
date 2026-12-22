@@ -115,5 +115,10 @@ The application returns structured JSON:
 - SQL syntax validation using a SQL parser.
 - Database integration and controlled query execution.
 
+## Video Demo
+
+https://github.com/user-attachments/assets/6b152df1-4101-4ca4-98ba-ad2a1b8c1cdd
+
+
 ## Author
 Harish Alakuntla
